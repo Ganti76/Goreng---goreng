@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Goreng - Goreng menyediakan aneka gorengan, rujak, dan minuman. Pesan langsung melalui WhatsApp.">
+  <title>Goreng - Goreng | Nikmat Setiap Gigitan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">GORENG<span>-GORENG</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#special">Our Special</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">Tentang Kami</a>
+    </nav>
+
+    <button class="cart-button" id="openCart">
+      <span>Keranjang</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <button class="hamburger" id="hamburger" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">SELAMAT DATANG DI GORENG - GORENG</p>
+        <h1>Rasa Nikmat,<br><span>Harga Bersahabat.</span></h1>
+        <p class="hero-description">
+          Temukan aneka gorengan renyah, rujak segar,
+          dan minuman nikmat dengan harga ramah di kantong.
+        </p>
+        <a href="#menu" class="primary-button">Lihat Menu <span>→</span></a>
+      </div>
+
+      <div class="hero-decoration">
+        <span class="circle circle-one"></span>
+        <span class="circle circle-two"></span>
+        <div class="hero-label">
+          <strong>ENAK</strong>
+          <span>Murah & Mengenyangkan</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="special-section section" id="special">
+      <div class="section-heading">
+        <p class="eyebrow">PILIHAN KAMI</p>
+        <h2>Our <span>Special</span></h2>
+        <p>Berbagai pilihan nikmat untuk menemani harimu.</p>
+      </div>
+
+      <div class="special-banner">
+        <img
+          src="images/our-special.png"
+          alt="Goreng - Goreng, aneka gorengan, rujak dan minuman"
+          onerror="this.style.display='none'; this.parentElement.classList.add('banner-fallback')"
+        >
+        <div class="banner-fallback-text">
+          <span>GORENG - GORENG</span>
+          <h3>Fresh, Tasty & Affordable</h3>
+          <p>Aneka Gorengan • Rujak • Minuman</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">MENU KAMI</p>
+        <h2>Pilih <span>Favoritmu</span></h2>
+        <p>Silakan pilih menu dan masukkan ke keranjang.</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab active" data-category="semua">Semua</button>
+        <button class="tab" data-category="gorengan">Gorengan</button>
+        <button class="tab" data-category="rujak">Rujak</button>
+        <button class="tab" data-category="minuman">Minuman</button>
+      </div>
+
+      <div id="newMenuSection" class="new-menu-section" hidden>
+        <div class="category-heading">
+          <div>
+            <p class="eyebrow">BARU DARI KAMI</p>
+            <h3>Menu <span>Baru</span></h3>
+          </div>
+        </div>
+        <div class="product-grid" id="newMenuGrid"></div>
+      </div>
+
+      <div id="menuContainer"></div>
+    </section>
+
+    <section class="about-section section" id="about">
+      <div class="about-content">
+        <p class="eyebrow">TENTANG KAMI</p>
+        <h2>Sederhana, Nikmat,<br><span>Bikin Ketagihan.</span></h2>
+        <p>
+          Goreng - Goreng hadir dengan aneka pilihan gorengan,
+          rujak, dan minuman dengan harga bersahabat.
+          Terima kasih sudah mendukung usaha kami!
+          <br><br>Goreng - goreng, Jl. Kedung Rejo, Dusun Kalimati, muncar, Kec. Muncar, Kabupaten Banyuwangi, Jawa Timur 68472
+        </p>
+        <a href="#menu" class="primary-button">Pesan Sekarang <span>→</span></a>
+      </div>
+      <div class="about-mark">
+        <span>G</span>
+        <small>GORENG - GORENG</small>
+      </div>
+    </section>
+
+    <section class="contact-section section">
+      <p class="eyebrow">ADA YANG KAMU INGINKAN?</p>
+      <h2>Yuk, Pesan <span>Sekarang!</span></h2>
+      <p>Pilih menu favoritmu dan pesan langsung melalui WhatsApp.</p>
+      <a href="#menu" class="primary-button">Mulai Memesan <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#" class="logo">GORENG<span>-GORENG</span></a>
+    <p>© 2026 Goreng - Goreng. Dibuat dengan sepenuh hati.</p>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">PESANANMU</p>
+        <h2>Keranjang</h2>
+      </div>
+      <button class="close-cart" id="closeCart" aria-label="Tutup keranjang">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <div class="empty-cart">
+        <span>🛒</span>
+        <p>Keranjangmu masih kosong.</p>
+        <small>Yuk, pilih menu favoritmu!</small>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total Pembayaran</span>
+        <strong id="cartTotal">Rp0</strong>
+      </div>
+
+      <div class="customer-form">
+        <label for="customerName">Nama pemesan</label>
+        <input id="customerName" type="text" placeholder="Masukkan namamu">
+
+        <label for="customerAddress">Alamat / catatan pesanan</label>
+        <textarea id="customerAddress" rows="2" placeholder="Masukkan alamat atau catatan"></textarea>
+      </div>
+
+      <button class="checkout-button" id="checkoutButton">
+        Pesan melalui WhatsApp <span>→</span>
+      </button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast">Berhasil ditambahkan ke keranjang</div>
+
+</body>
+</html>
